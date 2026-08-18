@@ -92,7 +92,10 @@ alt-minus = 'resize smart -50'
 alt-equal = 'resize smart +50'
 # Select workspace
 alt-z = 'workspace 1'
-alt-x = 'workspace 6'
+alt-c = 'workspace 6'
+alt-x = 'workspace 2'
+alt-d = 'workspace 3'
+
 alt-1 = 'workspace 1'
 alt-2 = 'workspace 2'
 alt-3 = 'workspace 3'
@@ -104,7 +107,10 @@ alt-8 = 'workspace 8'
 alt-9 = 'workspace 9'
 # Move focused window to workspace
 alt-shift-z = 'move-node-to-workspace 1'
-alt-shift-x = 'move-node-to-workspace 6'
+alt-shift-c = 'move-node-to-workspace 6'
+alt-shift-x = 'move-node-to-workspace 2'
+alt-shift-d = 'move-node-to-workspace 3'
+
 alt-shift-1 = 'move-node-to-workspace 1'
 alt-shift-2 = 'move-node-to-workspace 2'
 alt-shift-3 = 'move-node-to-workspace 3'
