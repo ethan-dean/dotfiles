@@ -8,3 +8,5 @@ On NixOS, Home Manager links the synced files in `~/.config/herdr-app` read-only
 2. When I approve, commit and push the dotfiles repo.
 3. Run `rebuild-dotfiles`, which needs a clean `/etc/nixos`. It locks the new dotfiles commit, switches, and commits and pushes `flake.lock`.
 4. A new file also needs an entry (with `force = true`) in `/etc/nixos/modules/herdr.nix`. Add it after step 3, so the locked dotfiles commit already has the file, then run `rebuild -s -n`.
+
+`rebuild -s -n` doesn't need a `sudo` password, so run it yourself rather than asking me to. It commits and pushes `/etc/nixos`.
